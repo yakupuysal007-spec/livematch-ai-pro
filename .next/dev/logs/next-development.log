@@ -1,8 +1,778 @@
-{"timestamp":"00:00:11.688","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:20.731","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:00:21.908","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:00:27.450","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:00:29.940","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:00:31.537","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:01:09.913","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:01:12.621","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:09.067","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:12.961","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:13.068","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:13.072","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:13.126","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:13.128","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:13.131","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:13.135","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:13.137","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:13.140","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:13.146","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:13.153","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:13.155","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:13.162","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:13.165","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:15.434","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:47.023","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:48.659","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:54.632","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:00:54.980","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:01:01.397","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:01.400","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:01.401","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:01.482","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:01.486","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:01.488","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:01.490","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:01.494","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:01.495","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:01.497","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:01.527","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:01.533","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:01.547","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:02.117","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:01:12.086","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:12.272","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:01:30.098","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:30.404","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:01:32.683","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:01:32.875","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:02:27.010","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:27.011","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:27.013","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:27.014","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:27.016","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:27.089","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:27.093","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:27.096","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:27.098","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:27.117","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:27.119","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:27.121","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:27.127","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:27.132","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:02:28.478","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:04:47.802","source":"Server","level":"LOG","message":"✓ Compiled in 4.5s"}
+{"timestamp":"00:04:49.257","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:04:49.652","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:04:50.104","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:04:50.764","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:04:52.155","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:04:52.524","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:04:53.044","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:04:53.402","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:04:53.787","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:04:54.257","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:04:54.899","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:04:55.315","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:05:04.382","source":"Browser","level":"ERROR","message":"uncaughtError: ReferenceError: stats is not defined"}
+{"timestamp":"00:05:04.945","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught ReferenceError: stats is not defined\\u001b[39m\\n\\u001b[31m    at module evaluation (src/app/page.tsx:197:29)\\n    at module evaluation (src/app/page.tsx:197:42)\\u001b[39m\\n  \\u001b[90m195 |\\u001b[0m     </main>\\n  \\u001b[90m196 |\\u001b[0m   );\\n\\u001b[31m\\u001b[1m>\\u001b[0m \\u001b[90m197 |\\u001b[0m }console.log(\\u001b[33mJSON\\u001b[0m.stringify(stats, \\u001b[36mnull\\u001b[0m, \\u001b[35m2\\u001b[0m));\\n  \\u001b[90m    |\\u001b[0m                             \\u001b[31m\\u001b[1m^\\u001b[0m\""}
+{"timestamp":"00:05:04.946","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught ReferenceError: stats is not defined\u001b[39m\n\u001b[31m    at module evaluation (src/app/page.tsx:197:29)\n    at module evaluation (src/app/page.tsx:197:42)\u001b[39m\n  \u001b[90m195 |\u001b[0m     </main>\n  \u001b[90m196 |\u001b[0m   );\n\u001b[31m\u001b[1m>\u001b[0m \u001b[90m197 |\u001b[0m }console.log(\u001b[33mJSON\u001b[0m.stringify(stats, \u001b[36mnull\u001b[0m, \u001b[35m2\u001b[0m));\n  \u001b[90m    |\u001b[0m                             \u001b[31m\u001b[1m^\u001b[0m"}
+{"timestamp":"00:05:04.984","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught ReferenceError: stats is not defined\\u001b[39m\\n\\u001b[31m    at module evaluation (src/app/page.tsx:197:29)\\n    at module evaluation (src/app/page.tsx:197:42)\\u001b[39m\\n  \\u001b[90m195 |\\u001b[0m     </main>\\n  \\u001b[90m196 |\\u001b[0m   );\\n\\u001b[31m\\u001b[1m>\\u001b[0m \\u001b[90m197 |\\u001b[0m }console.log(\\u001b[33mJSON\\u001b[0m.stringify(stats, \\u001b[36mnull\\u001b[0m, \\u001b[35m2\\u001b[0m));\\n  \\u001b[90m    |\\u001b[0m                             \\u001b[31m\\u001b[1m^\\u001b[0m\""}
+{"timestamp":"00:05:04.984","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught ReferenceError: stats is not defined\u001b[39m\n\u001b[31m    at module evaluation (src/app/page.tsx:197:29)\n    at module evaluation (src/app/page.tsx:197:42)\u001b[39m\n  \u001b[90m195 |\u001b[0m     </main>\n  \u001b[90m196 |\u001b[0m   );\n\u001b[31m\u001b[1m>\u001b[0m \u001b[90m197 |\u001b[0m }console.log(\u001b[33mJSON\u001b[0m.stringify(stats, \u001b[36mnull\u001b[0m, \u001b[35m2\u001b[0m));\n  \u001b[90m    |\u001b[0m                             \u001b[31m\u001b[1m^\u001b[0m"}
+{"timestamp":"00:05:04.985","source":"Browser","level":"ERROR","message":"uncaughtError: ReferenceError: stats is not defined"}
+{"timestamp":"00:05:08.770","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:05:09.194","source":"Server","level":"ERROR","message":"⨯ ReferenceError: stats is not defined"}
+{"timestamp":"00:05:09.391","source":"Browser","level":"ERROR","message":"uncaughtError: ReferenceError: stats is not defined"}
+{"timestamp":"00:05:09.398","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught ReferenceError: stats is not defined\\u001b[39m\\n\\u001b[31m    at module evaluation (src/app/page.tsx:197:29)\\n    at module evaluation (src/app/page.tsx:197:42)\\u001b[39m\\n  \\u001b[90m195 |\\u001b[0m     </main>\\n  \\u001b[90m196 |\\u001b[0m   );\\n\\u001b[31m\\u001b[1m>\\u001b[0m \\u001b[90m197 |\\u001b[0m }console.log(\\u001b[33mJSON\\u001b[0m.stringify(stats, \\u001b[36mnull\\u001b[0m, \\u001b[35m2\\u001b[0m));\\n  \\u001b[90m    |\\u001b[0m                             \\u001b[31m\\u001b[1m^\\u001b[0m\""}
+{"timestamp":"00:05:09.398","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught ReferenceError: stats is not defined\u001b[39m\n\u001b[31m    at module evaluation (src/app/page.tsx:197:29)\n    at module evaluation (src/app/page.tsx:197:42)\u001b[39m\n  \u001b[90m195 |\u001b[0m     </main>\n  \u001b[90m196 |\u001b[0m   );\n\u001b[31m\u001b[1m>\u001b[0m \u001b[90m197 |\u001b[0m }console.log(\u001b[33mJSON\u001b[0m.stringify(stats, \u001b[36mnull\u001b[0m, \u001b[35m2\u001b[0m));\n  \u001b[90m    |\u001b[0m                             \u001b[31m\u001b[1m^\u001b[0m"}
+{"timestamp":"00:05:50.348","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:50.495","source":"Server","level":"ERROR","message":"⨯ ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:05:50.509","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:50.510","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:51.134","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:51.134","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:51.135","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:51.135","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:51.136","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:51.136","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:51.146","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:51.147","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:51.147","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:51.488","source":"Browser","level":"ERROR","message":"uncaughtError: Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:05:51.500","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\\n\\n\\u001b[39m\\n\\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\\u001b[39m\""}
+{"timestamp":"00:05:51.501","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n\u001b[39m\n\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\u001b[39m"}
+{"timestamp":"00:05:51.509","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:51.509","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:51.509","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:51.509","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:51.566","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:51.566","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:51.567","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:51.568","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:51.568","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:51.568","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:52.258","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:53.211","source":"Server","level":"ERROR","message":"⨯ ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:05:53.376","source":"Browser","level":"ERROR","message":"uncaughtError: Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:05:53.382","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\\n\\n\\u001b[39m\\n\\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\\u001b[39m\""}
+{"timestamp":"00:05:53.383","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n\u001b[39m\n\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\u001b[39m"}
+{"timestamp":"00:05:53.616","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:53.616","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:53.616","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:53.617","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:53.619","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:53.620","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:53.674","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:53.674","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:53.675","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:54.259","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:54.259","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:54.259","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:54.725","source":"Server","level":"ERROR","message":"⨯ ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:05:54.877","source":"Browser","level":"ERROR","message":"uncaughtError: Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:05:54.877","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\\n\\n\\u001b[39m\\n\\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\\u001b[39m\""}
+{"timestamp":"00:05:54.877","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n\u001b[39m\n\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\u001b[39m"}
+{"timestamp":"00:05:54.911","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:54.917","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:54.918","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:54.958","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:54.960","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:54.961","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:55.266","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:55.266","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:57.937","source":"Server","level":"ERROR","message":"⨯ ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:05:58.009","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:58.019","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:58.032","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:58.053","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:58.055","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:58.055","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:58.202","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:58.213","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:58.213","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:58.387","source":"Browser","level":"ERROR","message":"uncaughtError: Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:05:58.388","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\\n\\n\\u001b[39m\\n\\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\\u001b[39m\""}
+{"timestamp":"00:05:58.390","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n\u001b[39m\n\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\u001b[39m"}
+{"timestamp":"00:05:58.484","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:58.485","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:58.486","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:58.526","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:58.528","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:58.528","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:58.540","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:58.541","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:05:58.542","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:05:59.258","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:59.258","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:59.258","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:59.258","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:05:59.258","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:08:32.293","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:08:32.301","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:08:32.424","source":"Server","level":"ERROR","message":"⨯ ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:08:33.397","source":"Server","level":"ERROR","message":"⨯ ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:08:33.411","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:08:33.411","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:08:33.413","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:08:33.413","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:08:34.299","source":"Browser","level":"ERROR","message":"uncaughtError: Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:08:34.313","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\\n\\n\\u001b[39m\\n\\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\\u001b[39m\""}
+{"timestamp":"00:08:34.315","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n\u001b[39m\n\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\u001b[39m"}
+{"timestamp":"00:08:34.538","source":"Browser","level":"ERROR","message":"uncaughtError: Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:08:34.539","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\\n\\n\\u001b[39m\\n\\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\\u001b[39m\""}
+{"timestamp":"00:08:34.539","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n\u001b[39m\n\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\u001b[39m"}
+{"timestamp":"00:08:35.260","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:08:35.260","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:08:35.260","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:08:35.260","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:08:35.260","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:08:59.397","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:08:59.397","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:08:59.398","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:08:59.399","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:08:59.399","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:08:59.400","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:09:00.792","source":"Server","level":"ERROR","message":"⨯ ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:09:00.852","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:09:00.854","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:09:00.854","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:09:00.967","source":"Browser","level":"ERROR","message":"uncaughtError: Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:09:00.968","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\\n\\n\\u001b[39m\\n\\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\\u001b[39m\""}
+{"timestamp":"00:09:00.968","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n\u001b[39m\n\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\u001b[39m"}
+{"timestamp":"00:09:00.995","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:09:00.996","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:09:00.996","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:09:01.046","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:09:01.048","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:09:01.048","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:09:01.268","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:09:01.268","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:09:01.794","source":"Server","level":"ERROR","message":"⨯ ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:09:01.913","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:09:01.935","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:09:01.950","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:09:02.136","source":"Browser","level":"ERROR","message":"uncaughtError: Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:09:02.137","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\\n\\n\\u001b[39m\\n\\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\\u001b[39m\""}
+{"timestamp":"00:09:02.138","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n\u001b[39m\n\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\u001b[39m"}
+{"timestamp":"00:09:02.266","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:09:02.269","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:09:02.273","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:09:02.468","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:09:02.476","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:09:02.484","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:09:02.491","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:09:02.502","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:09:02.504","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:09:02.558","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:09:03.259","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:09:03.259","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:15:07.443","source":"Server","level":"ERROR","message":"⨯ ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:15:07.558","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:15:07.568","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:15:07.574","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:15:07.592","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:15:07.594","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:15:07.595","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:15:07.925","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:15:07.927","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:15:07.932","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:15:08.311","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:15:08.311","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:15:08.311","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:15:08.413","source":"Browser","level":"ERROR","message":"uncaughtError: Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n"}
+{"timestamp":"00:15:08.427","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\\n\\n\\u001b[39m\\n\\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\\u001b[39m\""}
+{"timestamp":"00:15:08.428","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught Error: ./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed\n\n\u001b[39m\n\u001b[31m    at <unknown> (Error: ./src/app/page.tsx:197:1)\n    at <unknown> (Error: (./src/app/page.tsx:197:1)\u001b[39m"}
+{"timestamp":"00:15:08.722","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:15:08.724","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:15:08.724","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:15:08.779","source":"Server","level":"ERROR","message":"[browser] \"./src/app/page.tsx:197:1\\nExpected '}', got '<eof>'\\n  195 |     </main>\\n  196 |   );\\n> 197 |\\n      | ^\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:15:08.781","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed \"\""}
+{"timestamp":"00:15:08.782","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:15:09.269","source":"Browser","level":"ERROR","message":"./src/app/page.tsx:197:1\nExpected '}', got '<eof>'\n  195 |     </main>\n  196 |   );\n> 197 |\n      | ^\n\nParsing ecmascript source code failed"}
+{"timestamp":"00:17:19.499","source":"Server","level":"LOG","message":"✓ Compiled in 2s"}
+{"timestamp":"00:17:25.640","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:17:25.643","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:25.842","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:25.860","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:25.861","source":"Server","level":"LOG","message":"Fixture: 1554900"}
+{"timestamp":"00:17:25.862","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.040","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.070","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.077","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.261","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.276","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.298","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.403","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.408","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.421","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.430","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.436","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.441","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.441","source":"Server","level":"LOG","message":"Fixture: 1534791"}
+{"timestamp":"00:17:26.441","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.445","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.446","source":"Server","level":"LOG","message":"Fixture: 1554900"}
+{"timestamp":"00:17:26.446","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.450","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.547","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.551","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.552","source":"Server","level":"LOG","message":"Fixture: 1534365"}
+{"timestamp":"00:17:26.552","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.693","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.697","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.701","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.701","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:17:26.702","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.709","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.709","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:17:26.709","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.723","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:17:26.724","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.728","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:17:26.728","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.731","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.732","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:17:26.732","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.733","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.734","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.735","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:17:26.735","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.736","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.737","source":"Server","level":"LOG","message":"Fixture: 1527634"}
+{"timestamp":"00:17:26.739","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.740","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.740","source":"Server","level":"LOG","message":"Fixture: 1534791"}
+{"timestamp":"00:17:26.741","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.742","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.742","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:17:26.743","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.744","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.744","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:17:26.744","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.746","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:17:26.746","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.747","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.748","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.749","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:17:26.749","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.949","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.950","source":"Server","level":"LOG","message":"Fixture: 1527635"}
+{"timestamp":"00:17:26.950","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.952","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.952","source":"Server","level":"LOG","message":"Fixture: 1527635"}
+{"timestamp":"00:17:26.953","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.956","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.957","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.958","source":"Server","level":"LOG","message":"Fixture: 1527634"}
+{"timestamp":"00:17:26.959","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.960","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.961","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:17:26.962","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:26.964","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:26.965","source":"Server","level":"LOG","message":"Fixture: 1548800"}
+{"timestamp":"00:17:26.965","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:27.298","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:27.298","source":"Server","level":"LOG","message":"Fixture: 1548800"}
+{"timestamp":"00:17:27.299","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:27.300","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:27.300","source":"Server","level":"LOG","message":"Fixture: 1534365"}
+{"timestamp":"00:17:27.301","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:17:32.809","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:17:34.079","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:17:39.103","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:39.446","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:17:43.125","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:17:43.476","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:18:07.651","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:18:07.654","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:18:07.656","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:18:07.660","source":"Server","level":"LOG","message":"Fixture: 1548800"}
+{"timestamp":"00:18:07.661","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:18:07.665","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:18:07.666","source":"Server","level":"LOG","message":"Fixture: 1534365"}
+{"timestamp":"00:18:07.666","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:18:07.706","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:18:07.708","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:18:07.709","source":"Server","level":"LOG","message":"Fixture: 1534791"}
+{"timestamp":"00:18:07.709","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:18:07.710","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:18:07.711","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:18:07.712","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:18:07.713","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:18:07.714","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:18:07.715","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:18:07.715","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:18:07.717","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:18:07.717","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:18:07.718","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:18:07.719","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:18:07.720","source":"Server","level":"LOG","message":"Fixture: 1554900"}
+{"timestamp":"00:18:07.723","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:18:07.726","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:18:07.728","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:18:07.728","source":"Server","level":"LOG","message":"Fixture: 1527634"}
+{"timestamp":"00:18:07.729","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:18:07.734","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:18:07.735","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:18:07.738","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:18:07.742","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:18:07.743","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:18:07.745","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:18:07.746","source":"Server","level":"LOG","message":"Fixture: 1567575"}
+{"timestamp":"00:18:07.746","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:18:08.457","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:20:53.955","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:20:53.955","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:20:53.956","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:20:53.957","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:20:53.957","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:53.958","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:20:53.958","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:53.959","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:20:53.959","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:53.960","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:20:53.960","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:54.134","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:20:54.134","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:20:54.135","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:20:54.135","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:20:54.136","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:54.136","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:20:54.137","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:54.138","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:20:54.138","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:54.139","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:20:54.140","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:54.230","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:20:54.230","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:20:54.231","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:20:54.232","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:20:54.232","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:54.232","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:20:54.233","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:54.233","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:20:54.234","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:54.234","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:20:54.234","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:54.335","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:20:54.336","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:20:54.337","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:20:54.338","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:20:54.338","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:54.339","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:20:54.339","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:54.339","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:20:54.340","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:20:54.340","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:20:54.342","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.910","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.911","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.911","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.913","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.913","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.914","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.914","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.915","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.915","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.917","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.918","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.919","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.926","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.927","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.927","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.928","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.928","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.928","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:07.929","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:21:07.930","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.930","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:21:07.931","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.931","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:21:07.932","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.933","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:21:07.933","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.933","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:21:07.934","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.934","source":"Server","level":"LOG","message":"Fixture: 1527634"}
+{"timestamp":"00:21:07.934","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.935","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:21:07.936","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.936","source":"Server","level":"LOG","message":"Fixture: 1534365"}
+{"timestamp":"00:21:07.938","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.940","source":"Server","level":"LOG","message":"Fixture: 1554900"}
+{"timestamp":"00:21:07.941","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.941","source":"Server","level":"LOG","message":"Fixture: 1534791"}
+{"timestamp":"00:21:07.942","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.942","source":"Server","level":"LOG","message":"Fixture: 1548800"}
+{"timestamp":"00:21:07.943","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.943","source":"Server","level":"LOG","message":"Fixture: 1567575"}
+{"timestamp":"00:21:07.944","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.944","source":"Server","level":"LOG","message":"Fixture: 1527635"}
+{"timestamp":"00:21:07.945","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.946","source":"Server","level":"LOG","message":"Fixture: 1547930"}
+{"timestamp":"00:21:07.946","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:07.947","source":"Server","level":"LOG","message":"Fixture: 1547931"}
+{"timestamp":"00:21:07.947","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.125","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.126","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.126","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.126","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.127","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.127","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.128","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.128","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.129","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.129","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.130","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.132","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.133","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.133","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.135","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.135","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.139","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.140","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.142","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:21:08.142","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.142","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:21:08.143","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.143","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:21:08.144","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.144","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:21:08.145","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.146","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:21:08.146","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.147","source":"Server","level":"LOG","message":"Fixture: 1527634"}
+{"timestamp":"00:21:08.147","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.148","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:21:08.148","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.148","source":"Server","level":"LOG","message":"Fixture: 1534365"}
+{"timestamp":"00:21:08.149","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.149","source":"Server","level":"LOG","message":"Fixture: 1554900"}
+{"timestamp":"00:21:08.150","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.150","source":"Server","level":"LOG","message":"Fixture: 1534791"}
+{"timestamp":"00:21:08.151","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.151","source":"Server","level":"LOG","message":"Fixture: 1548800"}
+{"timestamp":"00:21:08.152","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.153","source":"Server","level":"LOG","message":"Fixture: 1567575"}
+{"timestamp":"00:21:08.155","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.157","source":"Server","level":"LOG","message":"Fixture: 1527635"}
+{"timestamp":"00:21:08.158","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.159","source":"Server","level":"LOG","message":"Fixture: 1547930"}
+{"timestamp":"00:21:08.159","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.159","source":"Server","level":"LOG","message":"Fixture: 1547931"}
+{"timestamp":"00:21:08.160","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.295","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.295","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.296","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.296","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.297","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.298","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.298","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.298","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.299","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.299","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.300","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.301","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.302","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.303","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.304","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.307","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.308","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.308","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.309","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:21:08.310","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.310","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:21:08.311","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.311","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:21:08.311","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.312","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:21:08.313","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.313","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:21:08.313","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.314","source":"Server","level":"LOG","message":"Fixture: 1527634"}
+{"timestamp":"00:21:08.314","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.315","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:21:08.315","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.315","source":"Server","level":"LOG","message":"Fixture: 1534365"}
+{"timestamp":"00:21:08.316","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.316","source":"Server","level":"LOG","message":"Fixture: 1554900"}
+{"timestamp":"00:21:08.317","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.317","source":"Server","level":"LOG","message":"Fixture: 1534791"}
+{"timestamp":"00:21:08.318","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.319","source":"Server","level":"LOG","message":"Fixture: 1548800"}
+{"timestamp":"00:21:08.319","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.320","source":"Server","level":"LOG","message":"Fixture: 1567575"}
+{"timestamp":"00:21:08.321","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.323","source":"Server","level":"LOG","message":"Fixture: 1527635"}
+{"timestamp":"00:21:08.324","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.324","source":"Server","level":"LOG","message":"Fixture: 1547930"}
+{"timestamp":"00:21:08.325","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.325","source":"Server","level":"LOG","message":"Fixture: 1547931"}
+{"timestamp":"00:21:08.326","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.458","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.459","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.459","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.459","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.460","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.460","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.461","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.461","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.462","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.462","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.462","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.463","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.464","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.465","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.467","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.467","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.470","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.472","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.476","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:21:08.476","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.477","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:21:08.477","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.478","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:21:08.478","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.479","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:21:08.480","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.481","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:21:08.481","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.483","source":"Server","level":"LOG","message":"Fixture: 1527634"}
+{"timestamp":"00:21:08.483","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.483","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:21:08.484","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.484","source":"Server","level":"LOG","message":"Fixture: 1534365"}
+{"timestamp":"00:21:08.484","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.485","source":"Server","level":"LOG","message":"Fixture: 1554900"}
+{"timestamp":"00:21:08.485","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.486","source":"Server","level":"LOG","message":"Fixture: 1534791"}
+{"timestamp":"00:21:08.486","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.491","source":"Server","level":"LOG","message":"Fixture: 1548800"}
+{"timestamp":"00:21:08.493","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.494","source":"Server","level":"LOG","message":"Fixture: 1567575"}
+{"timestamp":"00:21:08.495","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.495","source":"Server","level":"LOG","message":"Fixture: 1527635"}
+{"timestamp":"00:21:08.496","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.496","source":"Server","level":"LOG","message":"Fixture: 1547930"}
+{"timestamp":"00:21:08.497","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.498","source":"Server","level":"LOG","message":"Fixture: 1547931"}
+{"timestamp":"00:21:08.499","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.572","source":"Server","level":"LOG","message":"Fixture: 1581824"}
+{"timestamp":"00:21:08.573","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.575","source":"Server","level":"LOG","message":"Fixture: 1583714"}
+{"timestamp":"00:21:08.576","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.801","source":"Server","level":"LOG","message":"Fixture: 1581824"}
+{"timestamp":"00:21:08.802","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.814","source":"Server","level":"LOG","message":"Fixture: 1583714"}
+{"timestamp":"00:21:08.815","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.843","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.844","source":"Server","level":"LOG","message":"Fixture: 1583714"}
+{"timestamp":"00:21:08.845","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.847","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:08.849","source":"Server","level":"LOG","message":"Fixture: 1581824"}
+{"timestamp":"00:21:08.849","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:08.893","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:09.143","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:09.145","source":"Server","level":"LOG","message":"Fixture: 1581824"}
+{"timestamp":"00:21:09.145","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:09.147","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:09.153","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:09.154","source":"Server","level":"LOG","message":"Fixture: 1583714"}
+{"timestamp":"00:21:09.155","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:28.695","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:28.696","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:28.696","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:28.697","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:21:28.698","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:28.698","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:21:28.699","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:28.699","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:21:28.700","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:28.700","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:21:28.700","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:28.783","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:28.783","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:28.784","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:28.784","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:21:28.785","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:28.785","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:21:28.785","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:28.786","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:21:28.787","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:28.787","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:21:28.789","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:28.947","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:28.960","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:28.961","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:28.965","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:21:28.966","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:28.967","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:21:28.968","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:28.968","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:21:28.970","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:28.971","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:21:28.973","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:29.093","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:29.093","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:29.094","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:21:29.095","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:21:29.095","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:29.096","source":"Server","level":"LOG","message":"Fixture: 1519086"}
+{"timestamp":"00:21:29.096","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:29.097","source":"Server","level":"LOG","message":"Fixture: 1519087"}
+{"timestamp":"00:21:29.097","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:21:29.098","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:21:29.099","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:22:22.535","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:22:22.535","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:22:22.562","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:22:22.566","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:22:22.600","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:22:22.602","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:22:22.612","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:22:22.618","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:22:23.062","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:22:26.130","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:22:26.151","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:22:26.151","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:22:26.151","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:22:26.155","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:22:26.157","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:22:26.157","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:22:26.163","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:22:26.165","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:22:26.166","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:22:26.167","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:22:26.167","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:22:26.184","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:22:26.185","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:22:26.185","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:22:26.423","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:24:59.213","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:24:59.213","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:24:59.227","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:24:59.227","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:24:59.232","source":"Server","level":"LOG","message":"Fixture: 1519090"}
+{"timestamp":"00:24:59.233","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:24:59.270","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:24:59.272","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:24:59.697","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:25:10.265","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:25:10.273","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:25:10.283","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:25:10.284","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:25:10.285","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:25:10.296","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:25:10.301","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:25:10.303","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:25:10.304","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:25:10.334","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:25:10.338","source":"Server","level":"LOG","message":"Fixture: 1534365"}
+{"timestamp":"00:25:10.341","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:25:10.343","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:25:10.344","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:25:10.345","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:25:10.804","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:31:07.207","source":"Server","level":"LOG","message":"✓ Compiled in 3.8s"}
+{"timestamp":"00:31:09.170","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:31:09.171","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:31:09.173","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:31:09.173","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:09.174","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:31:09.174","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:09.175","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:31:09.175","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:09.175","source":"Server","level":"LOG","message":"Fixture: 1534365"}
+{"timestamp":"00:31:09.176","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:10.097","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:31:10.099","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:31:10.102","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:31:10.105","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:10.106","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:31:10.108","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:10.109","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:31:10.110","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:10.111","source":"Server","level":"LOG","message":"Fixture: 1534365"}
+{"timestamp":"00:31:10.112","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:10.448","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:31:10.449","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:31:10.450","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:31:10.459","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:10.460","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:31:10.462","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:10.464","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:31:10.465","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:10.466","source":"Server","level":"LOG","message":"Fixture: 1534365"}
+{"timestamp":"00:31:10.467","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:10.773","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:31:10.773","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:31:10.774","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:31:10.775","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:10.775","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:31:10.775","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:10.776","source":"Server","level":"LOG","message":"Fixture: 1527639"}
+{"timestamp":"00:31:10.776","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:10.776","source":"Server","level":"LOG","message":"Fixture: 1534365"}
+{"timestamp":"00:31:10.777","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:11.530","source":"Server","level":"LOG","message":"Fixture: 1519088"}
+{"timestamp":"00:31:11.531","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:11.532","source":"Server","level":"LOG","message":"API HATASI: {}"}
+{"timestamp":"00:31:11.533","source":"Server","level":"LOG","message":"Fixture: 1517208"}
+{"timestamp":"00:31:11.534","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:11.559","source":"Server","level":"LOG","message":"Fixture: 1527632"}
+{"timestamp":"00:31:11.560","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:11.564","source":"Server","level":"LOG","message":"Fixture: 1519091"}
+{"timestamp":"00:31:11.564","source":"Server","level":"LOG","message":"[]"}
+{"timestamp":"00:31:12.170","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}

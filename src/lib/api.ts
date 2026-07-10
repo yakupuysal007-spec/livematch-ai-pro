@@ -32,7 +32,7 @@ export async function getFixtureEvents(id: number) {
 export async function getLiveMatchesWithDetails() {
   const matches = await getLiveMatches();
 
-  const limited = matches.slice(0, 12);
+  const limited = matches.slice(0, 4);
 
   const detailed = await Promise.all(
     limited.map(async (m: any) => {
@@ -40,6 +40,8 @@ export async function getLiveMatchesWithDetails() {
         getFixtureStats(m.fixture.id),
         getFixtureEvents(m.fixture.id),
       ]);
+      console.log("Fixture:", m.fixture.id);
+console.log(JSON.stringify(stats, null, 2));
 
       return { ...m, liveStats: stats, events };
     })
